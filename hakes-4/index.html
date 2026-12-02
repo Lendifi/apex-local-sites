@@ -4,242 +4,279 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="data:,">
-<meta name="theme-color" content="#170e08">
-<title>Walk through the showroom | Hakes Flooring Company, Lehi (Private concept, not the official site)</title>
+<meta name="theme-color" content="#140c07">
+<title>Walk the showroom | Hakes Flooring Company, Lehi (Concept, not the official site)</title>
+<meta name="description" content="Concept design: scroll through the real Hakes Flooring showroom in Lehi, Utah.">
+<meta property="og:title" content="Walk the Hakes Flooring showroom (concept)">
+<meta property="og:description" content="Real footage of Suite 105 in Lehi. Scroll to walk through it.">
+<meta property="og:image" content="https://apexlocalsites.com/hakes-4/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.webp">
+<link rel="preload" href="anybody.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Anybody";src:url(anybody.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:block}
 @font-face{font-family:"Newsreader";src:url(newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
 :root{
-  --walnut:#2a1c12;--deep:#170e08;--slab:#d8d4ca;--kraft:#cfb690;--bone:#f1ece2;--oak:#c29a63;
-  --chalk:#2f62d6;--chalk-lt:#8fb2ff;--line:#4a7df0;
-  --gutter:clamp(18px,4.6vw,72px);--indent:clamp(16px,2.4vw,40px);
-  --display:"Anybody","Arial Narrow","Helvetica Neue",Arial,sans-serif;
-  --text:"Newsreader",Georgia,"Times New Roman",serif;
-  --ease:cubic-bezier(.2,.75,.2,1);
+  --deep:#140c07;--walnut:#2a1c12;--oak:#c29a63;--kraft:#d9c3a0;--bone:#f2ede3;--ink:#1c130c;
+  --chalk:#2f62d6;--chalk-lt:#9dbcff;--verify:#ffd34d;
+  --gutter:clamp(18px,4.6vw,72px);
+  --display:"Anybody","Arial Narrow",Arial,sans-serif;
+  --text:"Newsreader",Georgia,serif;
+  --out:cubic-bezier(.23,1,.32,1);
 }
-*,*::before,*::after{box-sizing:border-box}
-*{margin:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--deep);color:var(--bone);font-family:var(--text);font-size:clamp(1.06rem,.98rem + .35vw,1.28rem);line-height:1.5;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-img,svg,canvas{display:block;max-width:100%}
+*,*::before,*::after{box-sizing:border-box}*{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;background:var(--deep)}
+body{background:var(--deep);color:var(--bone);font-family:var(--text);font-size:clamp(1.06rem,1rem + .3vw,1.25rem);line-height:1.5;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,canvas{display:block;max-width:100%}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--line);outline-offset:3px;border-radius:4px}
-.d{font-family:var(--display);font-weight:800;font-variation-settings:"wdth" var(--wdth,100);line-height:.94;letter-spacing:-.012em}
-.ln{display:block;overflow:hidden;white-space:nowrap;padding:.09em 0 .13em;margin:-.09em 0 -.13em}
-.small{font-family:var(--display);font-weight:600;font-variation-settings:"wdth" 96;font-size:.8em;letter-spacing:.01em;line-height:1.3}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.5em 1.5em .56em;font-family:var(--display);font-weight:700;font-variation-settings:"wdth" 104;font-size:1rem;line-height:1.1;text-decoration:none;background:var(--bone);color:var(--walnut);border:0;border-radius:4px;cursor:pointer;transition:font-variation-settings .45s var(--ease),background .3s,color .3s}
-.btn:hover{font-variation-settings:"wdth" 124}
+:focus-visible{outline:3px solid var(--chalk-lt);outline-offset:3px;border-radius:4px}
+.d{font-family:var(--display);font-weight:800;font-variation-settings:"wdth" var(--w,100);line-height:.92;letter-spacing:-.015em}
+.sm{font-family:var(--display);font-weight:600;font-size:.78em;letter-spacing:.01em;line-height:1.3;font-variation-settings:"wdth" 92}
+.v{display:inline-block;font-family:var(--display);font-weight:700;font-size:.62rem;line-height:1;padding:.36em .5em .32em;border-radius:3px;background:var(--verify);color:#2a1c00;vertical-align:.2em;margin-left:.4em;letter-spacing:.04em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.5em 1.3em;font-family:var(--display);font-weight:700;font-size:1rem;font-variation-settings:"wdth" 100;text-decoration:none;border:0;border-radius:4px;cursor:pointer;background:var(--bone);color:var(--ink);transition:transform .16s var(--out),background-color .2s,font-variation-settings .3s var(--out)}
+.btn:hover{font-variation-settings:"wdth" 118}
+.btn:active{transform:scale(.97)}
 .btn.blue{background:var(--chalk);color:#fff}
+.btn.ghost{background:transparent;color:var(--bone);box-shadow:inset 0 0 0 1.5px rgba(242,237,227,.5)}
 
 /* preloader */
-.pre{position:fixed;inset:0;z-index:100;background:var(--deep);display:grid;place-items:center;transition:transform 1s cubic-bezier(.75,0,.2,1) .15s;animation:prefail .01s linear 6s forwards}
-.pre-in{width:min(78vw,520px)}
-.pre-name{font-size:clamp(1.3rem,4.6vw,2rem);--wdth:70;display:flex;justify-content:space-between;align-items:baseline}
-.pre-name i{font-style:normal;font-weight:500;font-size:.62em;opacity:.7}
-.pre-line{height:2px;background:var(--line);margin-top:14px;transform:scaleX(0);transform-origin:left;animation:preline 1.1s var(--ease) .1s forwards}
-@keyframes preline{0%{transform:scaleX(0)}55%{transform:scaleX(1)}66%{transform:scaleX(1) translateY(-5px)}77%{transform:scaleX(1) translateY(3px)}88%{transform:scaleX(1) translateY(-1.5px)}100%{transform:scaleX(1)}}
-@keyframes prefail{to{transform:translateY(-101%)}}
-.is-ready .pre{transform:translateY(-101%)}
+.pre{position:fixed;inset:0;z-index:90;background:var(--deep);display:grid;place-items:center;transition:transform .9s cubic-bezier(.76,0,.24,1) .1s;animation:fail .01s 4s forwards}
+.pre div{width:min(76vw,460px)}
+.pre p{font-family:var(--display);font-weight:800;font-size:clamp(1.2rem,4.4vw,1.8rem);font-variation-settings:"wdth" 72;display:flex;justify-content:space-between}
+.pre p i{font-style:normal;font-weight:500;opacity:.6;font-size:.6em;align-self:end}
+.pre b{display:block;height:2px;margin-top:12px;background:var(--chalk);transform:scaleX(0);transform-origin:left;animation:snap 1s var(--out) .1s forwards}
+@keyframes snap{0%{transform:scaleX(0)}60%{transform:scaleX(1)}72%{transform:scaleX(1) translateY(-4px)}86%{transform:scaleX(1) translateY(2px)}100%{transform:scaleX(1)}}
+@keyframes fail{to{transform:translateY(-101%)}}
+.ready .pre{transform:translateY(-101%)}
 
 /* fixed furniture */
-.chalk{position:fixed;top:0;left:var(--gutter);width:2px;height:100vh;height:100lvh;background:var(--line);transform:scaleY(0);transform-origin:top;z-index:40;pointer-events:none;opacity:.9}
-.nav{position:fixed;z-index:50;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px var(--gutter) 12px calc(var(--gutter) + var(--indent));color:var(--bone);transition:transform .5s var(--ease)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + env(safe-area-inset-top)) var(--gutter) 10px;transition:transform .35s var(--out)}
 .nav.hide{transform:translateY(-110%)}
-.brand{display:flex;align-items:center;text-decoration:none}
-.brand .logo{display:block;flex:none;height:56px;aspect-ratio:700/600;background:currentColor;-webkit-mask:url(img/hakes-logo-white.png) center/contain no-repeat;mask:url(img/hakes-logo-white.png) center/contain no-repeat}
-.nav .btn{min-height:44px;padding:.4em 1.1em .46em;font-size:.9rem}
-.nav-back{display:none;font-family:var(--display);font-weight:600;font-variation-settings:"wdth" 96;font-size:.95rem;text-decoration:none;margin-left:auto;margin-right:8px}
-@media(min-width:760px){.nav-back{display:block}}
-.concept{position:fixed;z-index:60;right:10px;bottom:10px;max-width:calc(100vw - 20px);padding:.4em .8em .46em;border-radius:4px;background:var(--chalk);color:#fff;font-family:var(--display);font-weight:600;font-variation-settings:"wdth" 90;font-size:.7rem;line-height:1.28;box-shadow:0 6px 24px rgba(10,5,0,.35)}
-.concept span{display:block;opacity:.82;font-weight:500}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.brand img{width:40px;height:auto;border-radius:3px}
+.brand span{font-family:var(--display);font-weight:800;font-variation-settings:"wdth" 78;font-size:1.05rem;line-height:1}
+.brand small{display:block;font-weight:600;font-size:.72em;opacity:.7;margin-top:2px}
+.nav .r{display:flex;gap:8px;align-items:center}
+.nav .btn{min-height:44px;font-size:.92rem;padding:.4em 1em}
+.tel{display:none}
+@media(min-width:760px){.tel{display:inline-flex}}
+.concept{position:fixed;z-index:60;right:10px;bottom:calc(8px + env(safe-area-inset-bottom));font-family:var(--display);font-weight:600;font-size:.66rem;line-height:1.25;padding:.45em .7em;border-radius:3px;background:rgba(20,12,7,.78);color:var(--bone);max-width:62vw;pointer-events:none;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.chalk{position:fixed;left:var(--gutter);top:0;width:2px;height:100lvh;background:var(--chalk);transform:scaleY(var(--p,0));transform-origin:top;z-index:45;pointer-events:none;opacity:.85}
 
-/* pinned stage */
-.pin{position:relative;height:calc(var(--len) * 100vh);height:calc(var(--len) * 100svh)}
-.pin-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0c0705}
-#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
-.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(8,4,2,.5) 100%)}
-.grain{position:absolute;inset:-50%;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-size:160px}
-.shade{position:absolute;left:0;right:0;bottom:0;height:46%;pointer-events:none;background:linear-gradient(to top,rgba(14,8,4,.78),rgba(14,8,4,0));opacity:var(--shade,1)}
+/* walk */
+.walk{position:relative;height:calc(var(--len,8.6) * 100svh)}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;background:#000 url(img/poster-m.webp) center/cover no-repeat}
+@media(min-aspect-ratio:1/1){.stage{background-image:url(img/poster-d.webp)}}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.shade{position:absolute;inset:0;pointer-events:none;background:
+  linear-gradient(to bottom,rgba(10,6,3,.62) 0%,rgba(10,6,3,0) 22%),
+  linear-gradient(to top,rgba(10,6,3,.82) 0%,rgba(10,6,3,.35) 30%,rgba(10,6,3,0) 55%),
+  radial-gradient(120% 90% at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.4) 100%)}
+.grain{position:absolute;inset:-50%;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.dim{position:absolute;inset:0;background:#0b0603;opacity:var(--dim,0);pointer-events:none}
 
-/* hero copy */
-.hero-copy{position:absolute;left:calc(var(--gutter) + var(--indent));right:var(--gutter);bottom:calc(110px + env(safe-area-inset-bottom));will-change:transform,opacity;z-index:5}
-.hero-copy .kick{font-size:.82rem;margin-bottom:.9em;color:var(--bone);opacity:.85}
-.hero-copy h1{font-size:clamp(2.1rem,8.8vw,5.4rem);--wdth:100}
-.hero-copy .lede{max-width:30ch;margin-top:1em;color:var(--bone);opacity:.92}
-.hint{display:flex;align-items:center;gap:.7em;margin-top:1.4em;font-size:.78rem;opacity:.85}
-.hint i{display:block;width:2px;height:28px;background:var(--line);transform-origin:top;animation:hint 1.8s var(--ease) infinite}
-@keyframes hint{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
-@media(min-width:900px){.hero-copy{bottom:12vh}.hero-copy h1{font-size:clamp(3.4rem,6.6vw,7rem)}}
+.hero{position:absolute;left:var(--gutter);right:var(--gutter);bottom:calc(9svh + env(safe-area-inset-bottom));padding-left:clamp(14px,2.2vw,36px)}
+.hero h1{font-size:clamp(3.3rem,min(14.5vw,15.5svh),12rem);--w:var(--hw,100)}
+.hero h1 span{display:block;white-space:nowrap}
+.hero h1 em{font-style:normal;color:var(--kraft)}
+.hero p{max-width:30ch;margin-top:.8em;font-size:clamp(1.05rem,1rem + .4vw,1.35rem);color:rgba(242,237,227,.92)}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.1em}
+.cue{display:flex;align-items:center;gap:10px;margin-top:1.2em;opacity:.75}
+.cue i{display:block;width:44px;height:2px;background:var(--chalk-lt);transform-origin:left;animation:cue 1.8s var(--out) infinite}
+@keyframes cue{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1);opacity:0}}
 
-/* frosted glass labels */
-.lab{position:absolute;z-index:6;left:calc(var(--gutter) + var(--indent));width:min(calc(100vw - var(--gutter) - var(--indent) - 18px),400px);bottom:calc(76px + env(safe-area-inset-bottom));padding:16px 18px 17px;border-radius:4px;color:var(--bone);
-  background:linear-gradient(135deg,rgba(241,236,226,.20),rgba(241,236,226,.07));-webkit-backdrop-filter:blur(18px) saturate(1.25);backdrop-filter:blur(18px) saturate(1.25);
-  border:1px solid rgba(241,236,226,.30);box-shadow:0 14px 40px rgba(8,4,2,.35),inset 0 1px 0 rgba(255,255,255,.22);
-  opacity:0;visibility:hidden;will-change:transform,opacity}
-.lab::before{content:"";position:absolute;left:-1px;top:14px;bottom:14px;width:3px;border-radius:2px;background:var(--line)}
-.lab h2{font-size:clamp(1.55rem,6.8vw,2.3rem);--wdth:100;text-shadow:0 1px 14px rgba(0,0,0,.45)}
-.lab p{margin-top:.5em;font-size:.92em;line-height:1.35;opacity:.92}
-.lab .tag{display:block;font-size:.7rem;color:var(--chalk-lt);margin-bottom:.7em}
-@media(min-width:900px){.lab{bottom:13vh;width:420px;padding:20px 24px 22px}}
-.leader{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:4;overflow:visible}
-.leader line{stroke:rgba(241,236,226,.85);stroke-width:1.5}
-.leader circle.o{fill:none;stroke:rgba(241,236,226,.9);stroke-width:1.5}
-.leader circle.i{fill:var(--bone)}
+.stop{position:absolute;left:calc(var(--gutter) + clamp(14px,2.2vw,36px));right:var(--gutter);bottom:calc(10svh + env(safe-area-inset-bottom));max-width:520px;padding:20px 22px 22px;border-radius:4px;background:rgba(20,12,7,.38);-webkit-backdrop-filter:blur(16px) saturate(1.25);backdrop-filter:blur(16px) saturate(1.25);border:1px solid rgba(255,255,255,.14);opacity:0;visibility:hidden;transform:translate3d(0,var(--ty,24px),0)}
+.stop::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:2px;background:var(--chalk-lt);transform:scaleX(var(--o,0));transform-origin:left}
+.stop .sm{color:var(--kraft)}
+.stop h2{font-size:clamp(2.3rem,min(8.4vw,8.5svh),4.6rem);margin:.18em 0 .22em;--w:var(--sw,100)}
+.stop p{color:rgba(242,237,227,.92)}
+.stop.r{left:auto;right:var(--gutter)}
+.quote{position:absolute;left:var(--gutter);right:var(--gutter);top:50%;transform:translate3d(0,calc(-50% + var(--ty,24px)),0);text-align:center;opacity:0;visibility:hidden}
+.quote blockquote{font-family:var(--text);font-style:italic;font-weight:400;font-size:clamp(1.9rem,min(6.6vw,7svh),4.8rem);line-height:1.08;max-width:18ch;margin:0 auto;text-wrap:balance}
+.quote p{margin-top:1em}
+.end{position:absolute;left:var(--gutter);right:var(--gutter);bottom:calc(10svh + env(safe-area-inset-bottom));padding-left:clamp(14px,2.2vw,36px);opacity:0;visibility:hidden;transform:translate3d(0,var(--ty,24px),0)}
+.end h2{font-size:clamp(3rem,min(13vw,14svh),10rem)}
+.end .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:1em}
+.meter{position:absolute;right:var(--gutter);top:calc(76px + env(safe-area-inset-top));text-align:right;font-family:var(--display);font-weight:600;font-size:.74rem;font-variation-settings:"wdth" 90;color:rgba(242,237,227,.85);opacity:var(--mo,0)}
+.meter b{display:block;font-size:1.9rem;font-weight:800;line-height:1;font-variation-settings:"wdth" 70;color:var(--bone);font-feature-settings:"tnum"}
+.load{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--kraft);transform:scaleX(var(--l,0));transform-origin:left;opacity:.7;transition:opacity .6s}
+.load.done{opacity:0}
 
-.lab .fine{font-size:.74rem;opacity:.75;margin-top:.9em;line-height:1.3}
+/* sections */
+.sec{position:relative;padding:clamp(72px,12vw,150px) var(--gutter) clamp(64px,10vw,130px) calc(var(--gutter) + clamp(18px,2.6vw,44px))}
+.sec::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--chalk);transform:scaleX(var(--snap,0));transform-origin:left}
+.light{background:var(--bone);color:var(--ink)}
+.light .sm.k{color:#6b4e2e}
+.k{display:block;margin-bottom:1em;color:var(--kraft)}
+.sec h2.big{font-size:clamp(2.8rem,min(10.5vw,13svh),8.6rem);--w:var(--bw,100);max-width:12ch}
+.floors{list-style:none;margin-top:clamp(36px,6vw,72px);border-top:1px solid rgba(28,19,12,.18)}
+.floors li{display:grid;grid-template-columns:1fr;gap:4px 32px;padding:22px 0 24px;border-bottom:1px solid rgba(28,19,12,.18)}
+.floors h3{font-size:clamp(2rem,6.4vw,4.2rem);--w:var(--fw,70)}
+.floors p{max-width:44ch;color:#3b2c1f}
+.floors .sm{color:#6b4e2e}
+@media(min-width:900px){.floors li{grid-template-columns:minmax(300px,1.1fr) 1.2fr .8fr;align-items:baseline}}
 
-/* final CTA */
-.cta{position:absolute;z-index:7;left:calc(var(--gutter) + var(--indent));right:var(--gutter);bottom:calc(80px + env(safe-area-inset-bottom));opacity:0;visibility:hidden}
-.cta .card{padding:18px 18px 20px;border-radius:4px;max-width:440px;background:linear-gradient(135deg,rgba(23,14,8,.62),rgba(23,14,8,.38));-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);border:1px solid rgba(241,236,226,.26)}
-.cta h2{font-size:clamp(1.9rem,8.4vw,3rem);--wdth:100}
-.cta p{margin-top:.6em;font-size:.95em;opacity:.92;max-width:34ch}
-.cta .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.1em}
-.cta .btn{flex:1 1 150px}
-@media(min-width:900px){.cta{bottom:13vh}.cta .card{padding:24px 26px 26px}}
+.proof{display:grid;gap:clamp(36px,6vw,80px);margin-top:clamp(36px,6vw,64px)}
+@media(min-width:960px){.proof{grid-template-columns:1fr 1fr;align-items:start}}
+.score{font-size:clamp(6rem,24vw,15rem);line-height:.8;--w:var(--rw,60)}
+.proof ul{list-style:none;margin-top:1.2em;display:grid;gap:.5em}
+.proof li{padding-left:22px;position:relative}
+.proof li::before{content:"";position:absolute;left:0;top:.72em;width:12px;height:2px;background:var(--chalk-lt)}
+.photo{position:relative;border-radius:4px;overflow:hidden}
+.photo img{width:100%;height:auto;transform:scale(var(--ps,1.08));transform-origin:center}
+.cap{font-size:.86rem;opacity:.72;margin-top:.6em}
+.steps{list-style:none;display:grid;gap:20px;margin-top:clamp(40px,6vw,72px);counter-reset:s}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps li{border-top:2px solid rgba(242,237,227,.22);padding-top:14px}
+.steps b{display:block;font-family:var(--display);font-weight:800;font-size:2.4rem;line-height:1;color:var(--chalk-lt);font-variation-settings:"wdth" 70}
+.steps h3{font-family:var(--display);font-weight:700;font-size:1.2rem;margin:.4em 0 .2em}
+.steps p{font-size:.98rem;opacity:.85}
 
-/* after the walk */
-.after{position:relative;background:var(--slab);color:var(--walnut);padding:clamp(40px,8vh,90px) var(--gutter) 96px calc(var(--gutter) + var(--indent))}
-.after::before{content:"";position:absolute;top:0;left:var(--gutter);right:0;height:2px;background:var(--line)}
-.after h2{font-size:clamp(2.2rem,9vw,4.4rem);--wdth:104}
-.after .facts{margin-top:1.4em;display:grid;gap:1em;max-width:34em}
-.after .facts h3{font-family:var(--display);font-weight:700;font-variation-settings:"wdth" 96;font-size:.8rem;opacity:.7;margin-bottom:.15em}
-.after .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.6em}
-.after .btn{background:var(--walnut);color:var(--bone)}
-.after .btn.blue{background:var(--chalk);color:#fff}
-.after .honest{margin-top:2.2em;font-size:.82em;line-height:1.4;max-width:42em;opacity:.78}
-.after .powered{margin-top:2em;font-family:var(--display);font-weight:600;font-variation-settings:"wdth" 96;font-size:.82rem;opacity:.8}
+.visit{display:grid;gap:clamp(40px,6vw,80px);margin-top:clamp(36px,6vw,64px)}
+@media(min-width:960px){.visit{grid-template-columns:.9fr 1.1fr}}
+.facts{display:grid;gap:20px}
+.facts h3{font-family:var(--display);font-weight:700;font-size:.82rem;color:#6b4e2e;margin-bottom:.2em}
+.facts a{text-underline-offset:3px}
+form{display:grid;gap:14px;background:#fff;border-radius:4px;padding:clamp(18px,3vw,32px);box-shadow:0 1px 0 rgba(28,19,12,.08),0 18px 40px -24px rgba(28,19,12,.35)}
+form .two{display:grid;gap:14px}
+@media(min-width:560px){form .two{grid-template-columns:1fr 1fr}}
+label{display:grid;gap:6px;font-family:var(--display);font-weight:600;font-size:.86rem;color:#4a3828}
+input,select,textarea{font:inherit;font-family:var(--text);font-size:1.05rem;color:var(--ink);background:#faf7f1;border:1.5px solid #d6cbb8;border-radius:4px;padding:.65em .75em;min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--chalk);box-shadow:0 0 0 3px rgba(47,98,214,.18)}
+form .btn{width:100%}
+.demo{font-size:.86rem;color:#6b4e2e}
+.ok{display:none;padding:14px 16px;border-radius:4px;background:#e9f0ff;color:#17306b}
+.ok.on{display:block}
 
-/* fallback (no WebGL or reduced motion) */
-.fb{display:none}
-.fallback .pin,.fallback .chalk,.fallback .leader{display:none}
-.fallback .fb{display:block}
-.fb-step{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--deep)}
-.fb-step img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.fb-step::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,8,4,.82),rgba(14,8,4,0) 55%)}
-.fb-step .lab{position:relative;visibility:visible;opacity:1;left:auto;bottom:auto;margin:0 0 76px calc(var(--gutter) + var(--indent));z-index:2;will-change:auto}
-.fb-step.first .lab h2{font-size:clamp(2rem,9vw,3.4rem)}
-.fb-step .cta{position:relative;visibility:visible;opacity:1;left:auto;right:auto;bottom:auto;margin:0 var(--gutter) 80px calc(var(--gutter) + var(--indent));z-index:2}
-.fb-note{padding:14px var(--gutter) 14px calc(var(--gutter) + var(--indent));font-size:.8rem;background:var(--walnut);color:var(--bone)}
-.fb-step[data-pos="l"] img{object-position:0% 60%}
-.fb-step[data-pos="r"] img{object-position:100% 60%}
-.fb-step[data-pos="c"] img{object-position:42% 40%}
-@media(min-width:900px){.fb-step .lab{margin-bottom:13vh}}
-noscript .nojs{position:fixed;inset:0;z-index:200;background:var(--deep);padding:40px var(--gutter)}
+footer{background:var(--deep);padding:clamp(56px,9vw,110px) var(--gutter) calc(70px + env(safe-area-inset-bottom));overflow:hidden}
+.word{font-size:clamp(5rem,30vw,26rem);line-height:.78;--w:var(--ww,60);color:var(--bone);white-space:nowrap}
+footer .row{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;margin-top:clamp(28px,5vw,56px);font-size:.92rem;color:rgba(242,237,227,.75)}
+footer .pw{font-family:var(--display);font-weight:700;color:var(--bone)}
+.nojs{padding:20px var(--gutter);background:#3a2010}
+
+@media(prefers-reduced-motion:reduce){
+  .pre{transition:none}.cue i{animation:none}
+  .btn,.nav{transition:none}
+}
 </style>
 </head>
 <body>
-<div class="pre" aria-hidden="true"><div class="pre-in"><div class="pre-name d"><b>Hakes Flooring</b><i>Lehi, Utah</i></div><div class="pre-line"></div></div></div>
+<div class="pre" aria-hidden="true"><div><p>Hakes Flooring <i>Suite 105, Lehi</i></p><b></b></div></div>
 <div class="chalk" id="chalk" aria-hidden="true"></div>
+<p class="concept">Concept design. Not the official Hakes Flooring site.</p>
 
 <header class="nav" id="nav">
-  <a class="brand" href="../hakes-3/" aria-label="Hakes Flooring Company concept home"><span class="logo" role="img" aria-label="Hakes Flooring Company logo"></span></a>
-  <a class="nav-back" href="../hakes-3/">Back to the main concept</a>
-  <a class="btn" href="../hakes-3/#estimate">Free estimate</a>
+  <a class="brand" href="#top" aria-label="Hakes Flooring Company, back to top"><img src="img/logo.webp" width="160" height="137" alt=""><span>Hakes Flooring<small>Lehi, Utah</small></span></a>
+  <div class="r">
+    <a class="btn ghost tel" href="tel:+18016921977">(801) 692-1977</a>
+    <a class="btn blue" href="#estimate">Free estimate</a>
+  </div>
 </header>
 
-<div class="concept" role="note">Concept design. Not the official Hakes Flooring site.<span>Stylized 3D model based on a showroom walkthrough video.</span></div>
+<main id="top">
+<section class="walk" id="walk" aria-label="Scroll through the Hakes Flooring showroom">
+  <div class="stage" id="stage">
+    <canvas id="cv" aria-hidden="true"></canvas>
+    <div class="dim" id="dim"></div>
+    <div class="shade"></div>
+    <div class="grain"></div>
+    <div class="load" id="load"></div>
 
-<main>
-<section class="pin" id="walk" style="--len:9" aria-label="Scroll to walk through a 3D model of the Hakes Flooring showroom">
-  <div class="pin-stage" id="stage">
-    <canvas id="gl" aria-hidden="true"></canvas>
-    <div class="shade" id="shade" aria-hidden="true"></div>
-    <div class="vig" aria-hidden="true"></div>
-    <div class="grain" id="grain" aria-hidden="true"></div>
-    <svg class="leader" id="leader" aria-hidden="true"><line id="ll" x1="0" y1="0" x2="0" y2="0"/><circle class="o" id="lo" r="9" cx="0" cy="0"/><circle class="i" id="li" r="3.5" cx="0" cy="0"/></svg>
-
-    <div class="hero-copy" id="heroCopy">
-      <p class="kick small">Hakes Flooring Company &middot; Lehi, Utah &middot; Suite 105</p>
-      <h1 class="d" id="h1"><span class="ln"><span>Walk through</span></span><span class="ln"><span>our showroom</span></span></h1>
-      <p class="lede">Scroll and step inside. Carpet walls, sample boards and all.</p>
-      <div class="hint small" aria-hidden="true"><i></i>Scroll to walk in</div>
+    <div class="hero" id="hero">
+      <h1 class="d"><span>Walk into</span><span>our <em>Lehi</em></span><span>showroom.</span></h1>
+      <p>Real footage of Suite 105, shot on a phone. Scroll and you walk through the door.</p>
+      <div class="row"><a class="btn blue" href="#estimate">Get a free estimate</a><a class="btn ghost" href="#visit">Hours and address</a></div>
+      <div class="cue sm" aria-hidden="true"><i></i>Scroll to walk in</div>
     </div>
 
-    <div class="lab" id="lab-in" role="group">
-      <span class="tag small">Suite 105</span>
-      <h2 class="d">Step inside</h2>
-      <p>Through the glass doors and under the black beams.</p>
+    <div class="meter" id="meter" aria-hidden="true"><b id="mstop">01</b><span id="mname">The front door</span></div>
+
+    <div class="stop" data-a="33" data-b="45"><span class="sm">Suite 105, 1536 E 3500 N</span><h2 class="d">Step inside.</h2><p>Black beams overhead, sample racks on every wall, and boards down the middle.</p></div>
+    <div class="stop r" data-a="51" data-b="64"><span class="sm">Left wall</span><h2 class="d">Carpet, floor to ceiling.</h2><p>Anderson Tuftex books and color cards under black gooseneck lamps. Pull one out and feel it.</p></div>
+    <div class="stop" data-a="66" data-b="79"><span class="sm">Left wall, further back</span><h2 class="d">More to pull down.</h2><p>Dixie Home and TAS Flooring displays line the rest of the wall.</p></div>
+    <div class="stop r" data-a="82" data-b="96"><span class="sm">Back of the room</span><h2 class="d">The desk.</h2><p>Under two brass drum lamps, next to the back room where carpet rolls are stacked.</p></div>
+    <div class="stop" data-a="98" data-b="110"><span class="sm">Center floor</span><h2 class="d">Big boards, not tiny chips.</h2><p>Wood-look sample boards in low racks, staggered down the middle so you can see a floor, not a swatch.</p></div>
+    <div class="quote" id="quote" data-a="112" data-b="124"><blockquote>&ldquo;The bitterness of poor quality remains long after the sweetness of low price is forgotten.&rdquo;</blockquote><p class="sm">Framed on the showroom wall, credited on the sign to Benjamin Franklin.</p></div>
+    <div class="stop r" data-a="127" data-b="138"><span class="sm">Front right corner</span><h2 class="d">Rugs, hand-loomed.</h2><p>Antrim hand-loomed carpets and rugs, plus Naturally Aged Flooring racks by the window.</p></div>
+    <div class="end" id="end" data-a="139" data-b="999"><h2 class="d">Come stand<br>on a few.</h2><div class="row"><a class="btn blue" href="#estimate">Get a free estimate</a><a class="btn ghost" href="#visit">Plan a visit</a></div></div>
+  </div>
+</section>
+
+<section class="sec light" id="floors" data-snap>
+  <span class="sm k">What is on the rail</span>
+  <h2 class="d big" data-axis="bw">Five kinds of floor.</h2>
+  <ul class="floors">
+    <li data-row><h3 class="d">Hardwood</h3><p>Solid and engineered wood. It can be sanded and refinished, so one floor can outlast several kitchens.</p><span class="sm">Living rooms, bedrooms, stairs</span></li>
+    <li data-row><h3 class="d">Vinyl plank</h3><p>Waterproof and hard to hurt. The practical pick for kids, dogs and dropped pans.</p><span class="sm">Kitchens, baths, basements</span></li>
+    <li data-row><h3 class="d">Tile</h3><p>Porcelain and ceramic. Shrugs off water and wear and works over radiant heat.</p><span class="sm">Baths, entries, laundry rooms</span></li>
+    <li data-row><h3 class="d">Laminate</h3><p>The look of wood for less, with a hard wear layer that resists scratches.</p><span class="sm">Living areas, offices, bedrooms</span></li>
+    <li data-row><h3 class="d">Carpet</h3><p>Warm, quiet and soft. The comfortable choice for the rooms where you go barefoot.</p><span class="sm">Bedrooms, stairs, family rooms</span></li>
+  </ul>
+</section>
+
+<section class="sec" id="proof" data-snap>
+  <span class="sm k">What customers say</span>
+  <div class="proof">
+    <div>
+      <p class="d score" data-axis="rw">5.0</p>
+      <p>Out of 5, across 70 Google reviews.<span class="v">VERIFY</span></p>
+      <ul>
+        <li>Installers who know their craft</li>
+        <li>Prices that feel fair</li>
+        <li>Going out of the way for a customer</li>
+        <li>Giving back around Lehi</li>
+      </ul>
+      <p class="cap">Themes that come up in public reviews, paraphrased.<span class="v">VERIFY</span> Live Google reviews load here at launch.</p>
     </div>
-    <div class="lab" id="lab-anderson" role="group">
-      <span class="tag small">Left wall</span>
-      <h2 class="d">Anderson Tuftex</h2>
-      <p>Tall carpet racks, lit by black gooseneck barn lamps.</p>
+    <figure class="photo" data-par><img src="img/room.webp" width="900" height="675" alt="The Hakes Flooring showroom floor with sample boards and wall racks" loading="lazy" decoding="async"><figcaption class="cap">The Lehi showroom. Photo from Hakes.</figcaption></figure>
+  </div>
+  <ol class="steps">
+    <li><b>1</b><h3>Come see the boards</h3><p>Handle the samples. Bring a cabinet door or a paint chip.</p></li>
+    <li><b>2</b><h3>We measure, free</h3><p>We measure every room and price the job before any work starts.</p></li>
+    <li><b>3</b><h3>Install day</h3><p>The crew snaps a layout line and works room by room.</p></li>
+    <li><b>4</b><h3>Walk it with us</h3><p>We go over every room together before calling it done.</p></li>
+  </ol>
+</section>
+
+<section class="sec light" id="visit" data-snap>
+  <span class="sm k">Visit or get a quote</span>
+  <h2 class="d big" data-axis="bw">Bring your room size.</h2>
+  <div class="visit">
+    <div class="facts">
+      <div><h3>Showroom</h3><p>1536 E 3500 N, Suite 105<br>Lehi, UT 84043 &middot; <a href="https://www.google.com/maps/search/?api=1&amp;query=Hakes+Flooring+1536+E+3500+N+Suite+105+Lehi+UT" rel="noopener" target="_blank">Directions</a></p></div>
+      <div><h3>Hours</h3><p>Mon to Fri 10 AM to 6 PM<br>Sat 10 AM to 2 PM &middot; Sun closed<span class="v">VERIFY</span></p></div>
+      <div><h3>Phone</h3><p><a href="tel:+18016921977">(801) 692-1977</a></p></div>
+      <div><h3>Where we work</h3><p>Lehi, Saratoga Springs, Eagle Mountain, American Fork, Highland and Alpine.<span class="v">VERIFY</span></p></div>
+      <figure class="photo" data-par><img src="img/storefront.webp" width="900" height="675" alt="Hakes Flooring storefront at Suite 105 in Lehi" loading="lazy" decoding="async"><figcaption class="cap">Suite 105. Photo from Hakes.</figcaption></figure>
     </div>
-    <div class="lab" id="lab-dixie" role="group">
-      <span class="tag small">Left wall, further back</span>
-      <h2 class="d">Dixie Home and TAS Flooring</h2>
-      <p>More carpet and flooring displays along the wall.</p>
-    </div>
-    <div class="lab" id="lab-mohawk" role="group">
-      <span class="tag small">Left wall, by the screen</span>
-      <h2 class="d">Mohawk SmartStrand</h2>
-      <p>Carpet samples next to a digital screen.</p>
-    </div>
-    <div class="lab" id="lab-back" role="group">
-      <span class="tag small">Back wall</span>
-      <h2 class="d">The back room</h2>
-      <p>An open doorway to storage, with carpet rolls stacked inside.</p>
-    </div>
-    <div class="lab" id="lab-desk" role="group">
-      <span class="tag small">Back right</span>
-      <h2 class="d">The desk</h2>
-      <p>Two brass drum lamps hang over it.</p>
-    </div>
-    <div class="lab" id="lab-boards" role="group">
-      <span class="tag small">Center floor</span>
-      <h2 class="d">Wood-look sample boards</h2>
-      <p>Big flat boards in low racks, staggered down the middle.</p>
-    </div>
-    <div class="lab" id="lab-right" role="group">
-      <span class="tag small">Right wall</span>
-      <h2 class="d">Shaw Floors and Naturally Aged Flooring</h2>
-      <p>Shaw under the framed quote, and two tall racks by the window.</p>
-    </div>
-    <div class="lab" id="lab-antrim" role="group">
-      <span class="tag small">Front right corner</span>
-      <h2 class="d">Antrim Hand-Loomed Carpets &amp; Rugs</h2>
-      <p>The last stop, just inside the front glass.</p>
-    </div>
-    <div class="cta" id="cta">
-      <div class="card">
-        <h2 class="d">Visit the showroom</h2>
-        <p>Suite 105 in Lehi. Come see the real boards, books and rugs.</p>
-        <div class="row">
-          <a class="btn" href="../hakes-3/#visit">Visit the showroom</a>
-          <a class="btn blue" href="../hakes-3/#estimate">Get a free estimate</a>
-        </div>
+    <form id="estimate" novalidate>
+      <h3 class="d" style="font-size:clamp(1.8rem,4vw,2.6rem);color:var(--ink)">Free estimate</h3>
+      <div class="two">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
       </div>
-    </div>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Address of the job<input name="address" autocomplete="street-address" required></label>
+      <label>Floor you are leaning toward<select name="floor"><option>Not sure yet</option><option>Hardwood</option><option>Vinyl plank</option><option>Tile</option><option>Laminate</option><option>Carpet</option></select></label>
+      <label>Rooms and rough size<textarea name="rooms" placeholder="Kitchen and family room, about 600 sq ft"></textarea></label>
+      <button class="btn blue" type="submit">Request my estimate</button>
+      <p class="demo">Demo form for this concept. It is not connected yet, so nothing is sent.</p>
+      <p class="ok" id="ok" role="status" aria-live="polite"></p>
+    </form>
   </div>
-</section>
-
-<section class="fb" id="fb" aria-label="Photo walkthrough of the showroom">
-  <div class="fb-step first" data-pos="c"><picture><source media="(max-width:760px)" data-srcset="img/fb-01-entrance-p.jpg"><img data-src="img/fb-01-entrance-l.jpg" width="1080" height="675" alt="Inside the Hakes Flooring showroom, looking toward the back wall from the entrance. Frame from a walkthrough video by Hakes." decoding="async"></picture><div class="lab"><span class="tag small">Suite 105</span><h2 class="d">Walk through our showroom</h2><p>Hakes Flooring Company, Lehi, Utah. Stills from a walkthrough video, in order.</p></div></div>
-  <div class="fb-step" data-pos="c"><picture><source media="(max-width:760px)" data-srcset="img/fb-02-anderson-tuftex-p.jpg"><img data-src="img/fb-02-anderson-tuftex-l.jpg" width="1080" height="675" alt="Anderson Tuftex carpet rack on the left wall. Frame from a walkthrough video by Hakes." decoding="async"></picture><div class="lab"><span class="tag small">Left wall</span><h2 class="d">Anderson Tuftex</h2><p>Tall carpet racks, lit by black gooseneck barn lamps.</p></div></div>
-  <div class="fb-step" data-pos="c"><picture><source media="(max-width:760px)" data-srcset="img/fb-03-dixie-home-p.jpg"><img data-src="img/fb-03-dixie-home-l.jpg" width="1080" height="675" alt="Dixie Home display and TAS Flooring sign on the left wall. Frame from a walkthrough video by Hakes." decoding="async"></picture><div class="lab"><span class="tag small">Left wall, further back</span><h2 class="d">Dixie Home and TAS Flooring</h2><p>More carpet and flooring displays along the wall.</p></div></div>
-  <div class="fb-step" data-pos="c"><picture><source media="(max-width:760px)" data-srcset="img/fb-04-back-room-desk-p.jpg"><img data-src="img/fb-04-back-room-desk-l.jpg" width="1080" height="675" alt="Back wall with a storage room doorway, the desk and sample boards. Frame from a walkthrough video by Hakes." decoding="async"></picture><div class="lab"><span class="tag small">Back wall</span><h2 class="d">The back room and the desk</h2><p>An open doorway to storage, with carpet rolls stacked inside.</p></div></div>
-  <div class="fb-step" data-pos="c"><picture><source media="(max-width:760px)" data-srcset="img/fb-05-right-wall-quote-p.jpg"><img data-src="img/fb-05-right-wall-quote-l.jpg" width="1080" height="675" alt="Right wall with a Shaw display, a framed quote and two tall Naturally Aged Flooring racks. Frame from a walkthrough video by Hakes." decoding="async"></picture><div class="lab"><span class="tag small">Right wall</span><h2 class="d">Shaw Floors and Naturally Aged Flooring</h2><p>Shaw under the framed quote, and two tall racks by the window.</p></div></div>
-  <div class="fb-step" data-pos="c"><picture><source media="(max-width:760px)" data-srcset="img/fb-06-antrim-corner-p.jpg"><img data-src="img/fb-06-antrim-corner-l.jpg" width="1080" height="675" alt="Antrim Hand-Loomed Carpets and Rugs rack in the front right corner. Frame from a walkthrough video by Hakes." decoding="async"></picture><div class="lab"><span class="tag small">Front right corner</span><h2 class="d">Antrim Hand-Loomed Carpets &amp; Rugs</h2><p>The last stop, just inside the front glass.</p></div></div>
-  <div class="fb-step" data-pos="r"><picture><source media="(max-width:760px)" data-srcset="img/fb-06-antrim-corner-p.jpg"><img data-src="img/fb-06-antrim-corner-l.jpg" width="1080" height="675" alt="Antrim rack in the front right corner of the showroom. Frame from a walkthrough video by Hakes." decoding="async"></picture><div class="cta"><div class="card"><h2 class="d">Visit the showroom</h2><p>Suite 105 in Lehi. Come see the real boards, books and rugs.</p><div class="row"><a class="btn" href="../hakes-3/#visit">Visit the showroom</a><a class="btn blue" href="../hakes-3/#estimate">Get a free estimate</a></div></div></div></div>
-  <p class="fb-note small">Photo version of the walkthrough. Stills from a video by Hakes.</p>
-</section>
-
-<section class="after" id="after">
-  <h2 class="d">Come stand on a few</h2>
-  <div class="facts">
-    <div><h3 class="small">Showroom</h3><p>1536 E 3500 N, Suite 105<br>Lehi, UT 84043</p></div>
-    <div><h3 class="small">About this model</h3><p>A simplified 3D model built from photos and a walkthrough video Rod Hakes shared. Layout, shapes and sizes are approximate and stylized, so it is not to scale and it is not a floor plan.</p></div>
-  </div>
-  <div class="row">
-    <a class="btn" href="../hakes-3/#visit">Visit the showroom</a>
-    <a class="btn blue" href="../hakes-3/#estimate">Get a free estimate</a>
-  </div>
-  <p class="honest">Concept design. Not the official Hakes Flooring site. Stylized 3D model based on a showroom walkthrough video. Brands shown are only the ones visible in that video: Anderson Tuftex, TAS Flooring, Dixie Home, Mohawk SmartStrand, Shaw Floors, Naturally Aged Flooring and Antrim.</p>
-  <p class="powered">Powered by Apex Local Sites</p>
 </section>
 </main>
-<noscript><div class="nojs"><p>This page needs JavaScript. Open <a href="../hakes-3/">the main concept</a> instead.</p></div></noscript>
-<script type="module" src="app.js"></script>
+
+<footer>
+  <p class="d word" data-axis="ww" aria-hidden="true">Hakes</p>
+  <div class="row">
+    <p>Hakes Flooring Company. Flooring showroom and installation in Lehi, Utah.</p>
+    <p>Concept design prepared for review. Not the official Hakes Flooring site. The walkthrough is real footage from a video by Hakes, stabilized and color graded. Brand displays shown are the ones in that video. Items tagged VERIFY are unconfirmed.</p>
+    <p class="pw">Powered by Apex Local Sites</p>
+  </div>
+</footer>
+<noscript><div class="nojs">The walkthrough needs JavaScript. Everything else on this page works without it.</div><style>.pre{display:none}.hero{opacity:1}</style></noscript>
+<script src="app.js" defer></script>
 </body>
 </html>
